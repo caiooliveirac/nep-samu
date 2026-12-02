@@ -16,7 +16,7 @@
     "db:studio": "drizzle-kit studio"
   },
   "dependencies": {
-    "@auth/core": "^0.34.3",
+    "@auth/core": "^0.41.3",
     "@auth/drizzle-adapter": "^1.11.1",
     "@hookform/resolvers": "^5.2.2",
     "@radix-ui/react-avatar": "^1.1.11",
@@ -41,8 +41,8 @@
     "jose": "^6.2.2",
     "lucide-react": "^0.577.0",
     "nanoid": "^5.1.7",
-    "next": "16.2.0",
-    "next-auth": "5.0.0-beta.30",
+    "next": "16.4.6",
+    "next-auth": "5.0.0-beta.32",
     "next-themes": "^0.4.6",
     "nodemailer": "^9.0.5",
     "postgres": "^3.4.8",
@@ -66,7 +66,7 @@
     "babel-plugin-react-compiler": "1.0.0",
     "drizzle-kit": "^0.31.10",
     "eslint": "^9",
-    "eslint-config-next": "16.2.0",
+    "eslint-config-next": "16.4.6",
     "prettier": "^3.8.1",
     "tailwindcss": "^4",
     "tsx": "^4.21.0",

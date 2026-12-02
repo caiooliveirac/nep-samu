@@ -239,7 +239,7 @@ export function ProfissionaisClient({
     return list;
   }, [profissionais, search, filterProfissao, filterUnidade, filterStatus, sortKey, sortDir]);
 
-  function SortIcon({ col }: { col: SortKey }) {
+  function sortIcon(col: SortKey) {
     if (sortKey !== col)
       return <ArrowUpDown className="ml-1 inline h-3 w-3 opacity-40" />;
     return sortDir === "asc" ? (
@@ -347,19 +347,19 @@ export function ProfissionaisClient({
                 className="cursor-pointer select-none px-5 py-3 font-medium hover:text-[var(--text-primary)]"
                 onClick={() => handleSort("nome")}
               >
-                Nome <SortIcon col="nome" />
+                Nome {sortIcon("nome")}
               </th>
               <th
                 className="cursor-pointer select-none px-5 py-3 font-medium hover:text-[var(--text-primary)]"
                 onClick={() => handleSort("profissao")}
               >
-                Profissão <SortIcon col="profissao" />
+                Profissão {sortIcon("profissao")}
               </th>
               <th
                 className="cursor-pointer select-none px-5 py-3 font-medium hover:text-[var(--text-primary)]"
                 onClick={() => handleSort("unidade")}
               >
-                Unidade(s) <SortIcon col="unidade" />
+                Unidade(s) {sortIcon("unidade")}
               </th>
               <th className="px-5 py-3 font-medium">Status</th>
               <th className="px-5 py-3 font-medium text-right">Ações</th>
